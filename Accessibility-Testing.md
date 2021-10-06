@@ -1,3 +1,6 @@
+Introduction
+===
+
 A basic understanding of Accessibility Testing is essential for Web Developers to integrate into their daily web development practices.
 
 The Google Chrome Developer team put together a fantastic intro series for accessibility testing.
@@ -8,7 +11,7 @@ The Google Chrome Developer team put together a fantastic intro series for acces
 > Browser plugins like Lighthouse only test for **ONE** of the three tests listed below ( Visual Impairment ).  If Lighthouse is all you are using, you are missing 2/3 of your accessibility issues.
 
 Test #1: Visual Impairment
----
+===
 
 Some users have visual impairments where color contrast or combinations of colors could make a website impossible to use.  We also want to be sure that visual elements have descriptive text for those that cannot see the content you embed into the page.  Lastly, we want to make sure the page's overall structure makes sense for those accessing text-only versions of the website.
 
@@ -57,7 +60,7 @@ Here are the most common accessibility audit tools you can use for your preferre
 
 
 Test #2: Keyboard Navigation
----
+===
 
 Some users cannot use a mouse to navigate a website and rely 100% on keyboard navigation.  HTML elements have different keyboard navigation requirements.
 
@@ -104,7 +107,7 @@ Here is a breakdown of the different ARIA Roles of HTML elements and how keyboar
 `treeitem` | [File Directory Treeview Using Computed Properties](https://www.w3.org/TR/wai-aria-practices/examples/treeview/treeview-1/treeview-1a.html)<br>[File Directory Treeview Using Declared Properties](https://www.w3.org/TR/wai-aria-practices/examples/treeview/treeview-1/treeview-1b.html)<br>[Navigation Treeview Using Computed Properties](https://www.w3.org/TR/wai-aria-practices/examples/treeview/treeview-2/treeview-2a.html)<br>[Navigation Treeview Using Declared Properties](https://www.w3.org/TR/wai-aria-practices/examples/treeview/treeview-2/treeview-2b.html)
 
 Test #3: Screen Reader
----
+===
 
 Screen Readers rely heavily on Keyboard Navigation but require that the content also contain audible descriptions for those with visual impairments.
 
