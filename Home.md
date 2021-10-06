@@ -7,3 +7,4 @@ Welcome
 
 * [Accessibility Testing](https://github.com/manifestinteractive/manifestinteractive/wiki/Accessibility-Testing)
 * [Development Process](https://github.com/manifestinteractive/manifestinteractive/wiki/Development-Process)
+* [VS Code Extensions](https://github.com/manifestinteractive/manifestinteractive/wiki/VS-Code-Extensions)
