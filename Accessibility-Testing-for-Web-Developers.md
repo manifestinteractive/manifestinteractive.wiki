@@ -72,6 +72,7 @@ Here is a breakdown of the different ARIA Roles of HTML elements and how keyboar
 
  ARIA Role | Example
 ---------|--------
+ `accordion ` | [Accordion](https://www.w3.org/TR/wai-aria-practices-1.1/examples/accordion/accordion.html)
  `alertdialog` | [Alert Dialog](https://www.w3.org/TR/wai-aria-practices/examples/dialog-modal/alertdialog.html)
 `article` | [Feed](https://www.w3.org/TR/wai-aria-practices/examples/feed/feed.html)
 `button` | [Button](https://www.w3.org/TR/wai-aria-practices/examples/button/button.html)
