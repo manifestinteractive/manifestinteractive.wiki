@@ -1,6 +1,3 @@
-Accessibility Testing for Web Developers
-===
-
 A basic understanding of Accessibility Testing is essential for Web Developers to integrate into their daily web development practices.
 
 The Google Chrome Developer team put together a fantastic intro series for accessibility testing.
