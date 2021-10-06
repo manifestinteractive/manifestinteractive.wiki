@@ -1,5 +1,5 @@
 Branch Workflows
----
+===
 
 Our workflow consists of five types of branches, each with different roles:
 
